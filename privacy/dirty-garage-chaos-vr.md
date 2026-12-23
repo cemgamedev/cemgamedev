@@ -1,6 +1,6 @@
 # Privacy Policy – Dirty Garage Chaos VR
 
-**Totos Games Technologies** · Effective date: 7 November 2026 · [Türkçe metin aşağıda](#gizlilik-politikası--dirty-garage-chaos-vr)
+**Totos Games Technologies** · Effective date: 23 December 2026 · [Türkçe metin aşağıda](#gizlilik-politikası--dirty-garage-chaos-vr)
 
 > **In short:** Dirty Garage Chaos VR is a single-player, offline game for Meta Quest 3 and Quest 3S. It has no account,
 > no login, no chat or other social features, no ads and no analytics, and we do not run any server for it. We do not
@@ -51,9 +51,10 @@ is nothing on our side to disclose.
 
 ## 5. Children
 
-Dirty Garage Chaos VR is intended for teens and adults (13+). We do not knowingly collect personal information from anyone,
-including children. The game has no chat, no communication with other people, no ads, no external links and no real-money
-purchases inside the game. If you are a parent or guardian and have any question, please contact us.
+The store listing of Dirty Garage Chaos VR is open to players of mixed ages, including players aged 10 to 12. We do not
+knowingly collect personal information from anyone, including children. The game has no chat, no communication with other
+people, no ads, no external links and no real-money purchases inside the game. If you are a parent or guardian and have any
+question, please contact us.
 
 ## 6. How long data is kept
 
@@ -101,7 +102,7 @@ Website: [tolgakalaycioglu.com/totosgame](https://tolgakalaycioglu.com/totosgame
 
 # Gizlilik Politikası – Dirty Garage Chaos VR
 
-**Totos Games Technologies** · Yürürlük tarihi: 7 Kasım 2026
+**Totos Games Technologies** · Yürürlük tarihi: 23 Aralık 2026
 
 > **Kısaca:** Dirty Garage Chaos VR, Meta Quest 3 ve Quest 3S için tek oyunculu, çevrimdışı bir oyundur. Hesap, giriş,
 > sohbet veya başka sosyal özellik, reklam ve analitik yoktur; oyun için hiçbir sunucu çalıştırmıyoruz. Kişisel
@@ -152,9 +153,9 @@ verilecek bir bilgi yoktur.
 
 ## 5. Çocuklar
 
-Dirty Garage Chaos VR gençler ve yetişkinler (13+) içindir. Çocuklar dahil hiç kimseden bilerek kişisel bilgi toplamıyoruz.
-Oyunda sohbet, başka kişilerle iletişim, reklam, dış bağlantı ve gerçek parayla oyun içi satın alma yoktur. Ebeveyn veya
-vasiyseniz ve sorunuz varsa bize yazabilirsiniz.
+Dirty Garage Chaos VR'ın mağaza sayfası 10–12 yaş arası oyuncular dahil karma yaş grubuna açıktır. Çocuklar dahil hiç
+kimseden bilerek kişisel bilgi toplamıyoruz. Oyunda sohbet, başka kişilerle iletişim, reklam, dış bağlantı ve gerçek parayla
+oyun içi satın alma yoktur. Ebeveyn veya vasiyseniz ve sorunuz varsa bize yazabilirsiniz.
 
 ## 6. Saklama süresi
 
